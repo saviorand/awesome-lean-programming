@@ -660,6 +660,7 @@ Tactics and solver integrations that are useful when proving properties of progr
 - [huh](https://github.com/katzenpost/huh) - Remote shell over QUIC or TCP using a post-quantum Noise handshake.
 - [jam](https://github.com/katzenpost/jam) - Terminal group chat over the Katzenpost mixnet ([frank_chat](https://github.com/katzenpost/frank_chat) is the desktop and Android client).
 - [lean-ritsuryo](https://github.com/conao3/lean-ritsuryo) - Japanese statutory period and tax computations, with proofs about the shipped functions and a CLI.
+- [RuleGen](https://github.com/pjrpjr/rulegen) - Zero-Mathlib Lean 4.36.0 categorical compiler (74 theorems, 0 `sorryAx`) and CLI verifying official multi-cloud egress and LLM pricing compositions with exact micro-dollar cost algebra.
 - [lean-acme-widgets](https://github.com/pb64-lean/lean-acme-widgets) - CRUD service combining gRPC, refinement-typed protobuf validation, PostgreSQL and TLS.
 - [viper](https://github.com/arthurpaulino/viper) - Python environment manager written in Lean.
 - [lean4-raytracer](https://github.com/kmill/lean4-raytracer) - Simple raytracer.

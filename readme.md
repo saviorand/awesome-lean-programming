@@ -664,6 +664,7 @@ Tactics and solver integrations that are useful when proving properties of progr
 - [viper](https://github.com/arthurpaulino/viper) - Python environment manager written in Lean.
 - [lean4-raytracer](https://github.com/kmill/lean4-raytracer) - Simple raytracer.
 - [Shirika-RPC](https://github.com/eluvane/Shirika-RPC) - TypeScript worker RPC library whose protocol layer is checked in Lean.
+- [hachimia](https://github.com/Buddy-Further/hachimia) - Android native AI coding workspace with an 8-model pure-Init Lean 4.36.0 formal verification suite ([formal/](https://github.com/Buddy-Further/hachimia/tree/main/formal), 391 theorems, 0 sorry) modeling gateway auth, SSE replay, path confinement, scheduling, pagination, and WebView surface policies.
 
 **Games**
 - [flappy](https://github.com/paulcadman/flappy) - Clone of Flappy Bird built with raylean.

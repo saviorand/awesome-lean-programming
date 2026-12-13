@@ -606,6 +606,7 @@ Tactics and solver integrations that are useful when proving properties of progr
 
 **Agents & MCP**
 - [lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) - MCP server that gives agents diagnostics, goals, hovers and search through the Lean LSP.
+- [Lemryn](https://github.com/erangeles/lemryn-action) - CLI that compares Lean proof edits against a Git revision and reports changed statements and unresolved dependencies as JSON.
 - [lean4-skills](https://github.com/cameronfreer/lean4-skills) - Claude Code skills and plugins for Lean work.
 - [Lean Beam](https://github.com/leanprover/lean-beam) - Extends the Lean LSP server for agent- and tool-driven workflows.
 - [LeanTool](https://github.com/GasStationManager/LeanTool) - "Code interpreter" for Lean that LLMs can call.

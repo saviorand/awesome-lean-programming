@@ -154,6 +154,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [lean4-dep-audit](https://github.com/levzlotnik/lean4-dep-audit) - Traces a constant's transitive dependencies down to axioms, `extern`s and their C sources.
 - [Lean Fuzz](https://github.com/kiranandcode/lean-fuzz) - Grammar-based fuzzing for Lean DSLs, using parser tables extracted from the compiler.
 - [LeanProfiler](https://github.com/lean-dojo/LeanProfiler) - Runtime profiling of compiled Lean programs with nested spans, Perfetto traces and regression checks.
+- [leanprof](https://github.com/lambdaclass/leanprof) - Runtime, compile-time, and build-memory profiler for Lean 4 (shared-array copy detection, allocations, exact heartbeats, flame graphs, and CI regression checks).
 - [Leanwake](https://github.com/conao3/rust-leanwake) - Finds the slowest proofs in a Lake project and the tactics that take the time.
 - [tryAtEachStep](https://github.com/dwrensha/tryAtEachStep) - Runs a tactic at every step of a proof and reports where it closes the goal.
 - [lean-minimizer](https://github.com/kim-em/lean-minimizer) - Reduces a failing Lean file to a minimal, self-contained test case by delta debugging.

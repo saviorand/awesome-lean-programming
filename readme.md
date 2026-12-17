@@ -454,6 +454,8 @@ Tactics and solver integrations that are useful when proving properties of progr
 - [lean-auto](https://github.com/leanprover-community/lean-auto) - Interface between Lean and automated theorem provers.
 - [Duper](https://github.com/leanprover-community/duper) - Superposition-based automatic prover.
 - [LeanHammer](https://github.com/JOSHCLUNE/LeanHammer) - Hammer combining premise selection, ATPs and proof reconstruction.
+- [ProofRipple](https://github.com/nazeeh111/ProofRipple) - Derives consequences of supported Lean theorems, checks their proof terms in an independent pinned Lean process, and measures whether reusing them helps a bounded search.
+
 - [Canonical](https://github.com/chasenorman/CanonicalLean) - Exhaustive term search in dependent type theory.
 - [Leanwuzla](https://github.com/hargoniX/Leanwuzla) - Connects `bv_decide` to SMT-LIB.
 - [SMTLib-to-Lean](https://github.com/LeanHorn/SMTLib-to-Lean) - Translates SMT-LIB queries into Lean propositions, so a query the solver can't settle can be proved by hand.

@@ -157,6 +157,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [LeanProfiler](https://github.com/lean-dojo/LeanProfiler) - Runtime profiling of compiled Lean programs with nested spans, Perfetto traces and regression checks.
 - [leanprof](https://github.com/lambdaclass/leanprof) - Runtime, compile-time, and build-memory profiler for Lean 4 (shared-array copy detection, allocations, exact heartbeats, flame graphs, and CI regression checks).
 - [Leanwake](https://github.com/conao3/rust-leanwake) - Finds the slowest proofs in a Lake project and the tactics that take the time.
+- [ProofSpeed](https://github.com/nazeeh111/ProofSpeed) - Profiles kernel-reduction costs of Lean 4 proofs, tries replacement proofs and writes the result as ordinary Lean in a separate Lake package, keeping a rewrite only when independent checks pass and measured kernel replay improves.
 - [tryAtEachStep](https://github.com/dwrensha/tryAtEachStep) - Runs a tactic at every step of a proof and reports where it closes the goal.
 - [lean-minimizer](https://github.com/kim-em/lean-minimizer) - Reduces a failing Lean file to a minimal, self-contained test case by delta debugging.
 - [leangz](https://github.com/digama0/leangz) - Compressor and decompressor for `.olean` files.

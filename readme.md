@@ -541,6 +541,7 @@ Tactics and solver integrations that are useful when proving properties of progr
 - [DyLean](https://github.com/BobDyLean/dylean) - Symbolic analysis of cryptographic protocols.
 - [verified-3d-mesh-intersection](https://github.com/schildep/verified-3d-mesh-intersection) - Verified 3D constructive solid geometry.
 - [bitrep](https://github.com/KyleClouthier/bitrep) - Rust crate for bit-identical float reductions, with the merge algebra proved in Lean.
+- [ZENOS](https://github.com/zenos-org/zenos) - Desktop OS (Debian 13 + KDE Plasma) whose file-access and data-export decisions are Lean definitions with proofs; its services call a program built from the same definitions. Unaudited developer preview.
 - [code-verification](https://github.com/google-deepmind/code-verification) - Google DeepMind's proofs of Signal's security properties at the machine-code level.
 - [x86-formal-verification-research](https://github.com/Zellic/x86-formal-verification-research) - Zellic's theorems about x86-64 Linux binaries (compiled C functions, glibc, statically linked programs), with exported proofs anyone can check.
 - [Ship your interpreter](https://github.com/BasisResearch/ship-your-interpreter) - Proves a WHILE interpreter's RISC-V binary against a big-step semantics on the Sail model ([Lua](https://github.com/BasisResearch/ship-your-lua), [OCaml](https://github.com/BasisResearch/ship-your-ocaml), [tcc](https://github.com/BasisResearch/ship-your-tcc) and [SQLite](https://github.com/kiranandcode/ship-your-sqlite) follow-ups in progress).

@@ -155,6 +155,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [Lean Fuzz](https://github.com/kiranandcode/lean-fuzz) - Grammar-based fuzzing for Lean DSLs, using parser tables extracted from the compiler.
 - [LeanProfiler](https://github.com/lean-dojo/LeanProfiler) - Runtime profiling of compiled Lean programs with nested spans, Perfetto traces and regression checks.
 - [Leanwake](https://github.com/conao3/rust-leanwake) - Finds the slowest proofs in a Lake project and the tactics that take the time.
+- [ProofSpeed](https://github.com/nazeeh111/ProofSpeed) - Profiles kernel-reduction costs of Lean 4 proofs, tries replacement proofs and writes the result as ordinary Lean in a separate Lake package, keeping a rewrite only when independent checks pass and measured kernel replay improves.
 - [tryAtEachStep](https://github.com/dwrensha/tryAtEachStep) - Runs a tactic at every step of a proof and reports where it closes the goal.
 - [lean-minimizer](https://github.com/kim-em/lean-minimizer) - Reduces a failing Lean file to a minimal, self-contained test case by delta debugging.
 - [leangz](https://github.com/digama0/leangz) - Compressor and decompressor for `.olean` files.

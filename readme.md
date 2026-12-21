@@ -399,6 +399,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [LeanCert](https://github.com/alerad/leancert) - Verified interval arithmetic: bounds, root finding and optimization.
 - [interval](https://github.com/girving/interval) - Conservative floating-point interval arithmetic.
 - [lean-units](https://github.com/ecyrbe/lean-units) - SI physical unit system.
+- [steward-counting](https://github.com/DavidFox998/steward-counting) - Verified empirical-corpus layer for Lean 4 with exact UCUM units and FHIR R4 observation validation; counted units such as `{beats}/min` cannot silently erase to `/min`. Zero dependencies.
 - [lean-autograd](https://github.com/alok/lean-autograd) - Automatic differentiation following JAX's autodidax.
 - [lean4-mlir](https://github.com/brettkoonce/lean4-mlir) - Neural architectures specified in Lean, with verified GPU codegen.
 - [ginac-lean](https://github.com/utensil/ginac-lean) - GiNaC computer algebra bindings.

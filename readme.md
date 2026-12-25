@@ -67,6 +67,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [The Little Leaner](https://volland.github.io/little-leaner/) - Dependent types and proofs in Lean 4, one question at a time, with every program and goal golden-tested ([code](https://github.com/Volland/little-leaner)).
 - [TypeScript, meet Lean!](https://github.com/jessealama/flops2026) - Tutorial from FLOPS 2026 introducing Lean to TypeScript programmers.
 - [Type Checking in Lean 4](https://ammkrn.github.io/type_checking_in_lean4/) - Book on Lean's kernel and on implementing external type checkers ([source](https://github.com/ammkrn/type_checking_in_lean4)).
+- [Lean 4 from Scratch](https://www.youtube.com/playlist?list=PLDYDbr2AVILY) - Beginner video course in 29 short episodes, presented by an AI avatar, with exercises that open in the Lean playground ([exercises](https://github.com/stubbi/lean-4-from-scratch)).
 
 **Programming Languages & Verification**
 - [Software Foundations in Lean](https://github.com/plclub/sf-in-lean) - The Software Foundations textbooks, being translated from Rocq to Lean.

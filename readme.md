@@ -142,6 +142,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [lint-llm-proofs](https://github.com/jessealama/lint-llm-proofs) - Linters for patterns common in LLM-generated proofs.
 - [Leanwisp](https://github.com/conao3/rust-leanwisp) - Parser-aware source formatter with a Rust layout engine.
 - [Leankeel](https://github.com/conao3/rust-leankeel) - Linter that applies the fixes Lean itself suggests and keeps only those that re-elaboration confirms.
+- [formal-conjectures-lint](https://github.com/AIandLabor/formal-conjectures-lint) - Zero-dependency Python linter that checks Lean 4 files against `google-deepmind/formal-conjectures` PR conventions.
 
 **Analysis & Inspection**
 - [import-graph](https://github.com/leanprover-community/import-graph) - Analyze and visualize a package's import structure (`lake exe graph`).

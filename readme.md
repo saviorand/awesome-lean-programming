@@ -170,6 +170,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [Lean Kernel Arena](https://arena.lean-lang.org/) - Test suite and leaderboard for independent Lean kernel implementations ([source](https://github.com/leanprover/lean-kernel-arena)).
 - [SafeVerify](https://github.com/GasStationManager/SafeVerify) - Robustly checks submitted proofs and implementations against a reference.
 - [axiom-audit](https://github.com/leanprover-community/axiom-audit) - Axiom allowlist check that fails CI on `sorry`, `native_decide` or custom axioms.
+- [proofgate-lean](https://github.com/alpalbayrak91-boop/proofgate-lean) - Pre-build static policy gate for Lean 4 with transitive local import scanning and SARIF 2.1.0 output.
 
 ## Testing
 

@@ -633,6 +633,7 @@ Tactics and solver integrations that are useful when proving properties of progr
 - [lode](https://github.com/typednotes/lode) - Coding agent written in Lean that writes typed functions and reactive graphs for lun, in a repository it shares with you.
 - [vericoding](https://github.com/alok/vericoding-skill) - Agent skill for writing code with a machine-checked proof against a frozen spec, with a gate that rejects cheating proofs.
 - [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - Workbench and agent runtime for proving theorems in Lean that checks the formal statement against the original problem before proof search.
+- [REA-math](https://github.com/foldablezombie/REA-math) - Agent skill that explains Lean 4 proofs in natural language and links each step to the relevant Lean declarations.
 
 **Programmatic Access to Lean**
 - [REPL](https://github.com/leanprover-community/repl) - JSON REPL that reports errors, sorries and proof states.

@@ -571,6 +571,7 @@ Tactics and solver integrations that are useful when proving properties of progr
 - [EVM Golf](https://github.com/figtracer/evm-golf) - Rewrites deployed EVM bytecode to save gas, keeping a change only if Lean proves it and revm replays your transactions with the same results.
 - [lean-svm](https://github.com/aeyakovenko/lean-svm) - Optimizing compiler from Lean to Solana sBPF (research, unaudited).
 - [FlashProve](https://github.com/anthropics/FlashProve) - Anthropic research prototype for zero-knowledge proofs of which model answered a request (unmaintained).
+- [Meridian](https://github.com/meridian-network-33/meridian) - Receipts for deployed Solana programs with Lean 4 invariant models checked against the real ELF bytes; model-to-bytecode equivalence is differential, not proved.
 
 ## Compilers, Kernels & Language Implementations
 

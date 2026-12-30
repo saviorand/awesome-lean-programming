@@ -105,6 +105,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [bubble](https://github.com/kim-em/bubble) - Open Lean projects and PRs in sandboxed VS Code containers so untrusted code can't touch your machine.
 - [Paperproof](https://github.com/Paper-Proof/paperproof) - Infoview that shows proofs as pen-and-paper-style trees.
 - [bare-devcontainer/templates](https://github.com/bare-devcontainer/templates/tree/main/src/lean) - Security-focused Lean 4 dev container with elan, persisted toolchains and Mathlib cache. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/lean).
+- [Clew](https://github.com/RutaTang/Clew) - Open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding code on macOS and Linux, with Lean highlighting, outlines, import graphs, proof goals, and diagnostics through the Lean language server.
 
 ## Build, Packaging & CI
 

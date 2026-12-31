@@ -407,6 +407,7 @@ Core projects maintained by the Lean FRO and the Lean community.
 - [ginac-lean](https://github.com/utensil/ginac-lean) - GiNaC computer algebra bindings.
 - [LeanSage](https://github.com/oOo0oOo/LeanSage) - Call SageMath from Lean.
 - [Tgrad](https://github.com/theoriclabs/t-grad) - Demo bf16 matrix-multiply runtime on Apple Silicon Metal, owned by Lean and driven from Python.
+- [DiscreteWeyl](https://github.com) - Zero-axiom 16-module Lean 4 formalization and Python/PyTorch suite for discrete conformal geometry, simplicial gauge loops, and shock-shielded S³ neural dynamics.
 
 ### FFI & Language Interop
 

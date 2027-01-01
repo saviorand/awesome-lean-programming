@@ -554,6 +554,7 @@ Tactics and solver integrations that are useful when proving properties of progr
 - [SecureMessaging](https://github.com/Beneficial-AI-Foundation/secure-messaging) - Specifications and proofs for secure messaging protocols on VCVio.
 - [droidsaw-lean](https://github.com/droidsaw/droidsaw-lean) - Proofs of decompiler invariants, such as parser totality and dominator properties, for the droidsaw Android binary analyzer.
 - [PolyXOR128](https://github.com/orlp/polyxor) - Rust universal hash function for data integrity checks, with its collision bound proved in Lean.
+- [shrincs-proofs](https://github.com/bitcoin-2050/shrincs-proofs) - Proofs that a Rust crate accepts a SHRINCS hash-based signature exactly when BIP 363 does.
 
 **Blockchain & Zero Knowledge**
 - [EVMYulLean](https://github.com/NethermindEth/EVMYulLean) - Executable formal model of the EVM and Yul.
